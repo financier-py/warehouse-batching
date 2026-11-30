@@ -58,10 +58,6 @@ uv sync
 uv run python src/compare.py
 ```
 
-Три смены считаются пару минут, почти все время уходит на CP-SAT.
-
-Картинку с маршрутом рисует `uv run python src/plots.py`.
-
 Как далее проверять такие алгоритмы на настоящем складе, разберу в [warehouse-switchback](https://github.com/financier-py/warehouse-switchback).
 
 Код - [MIT](LICENSE).
